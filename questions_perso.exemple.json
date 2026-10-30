@@ -1,0 +1,26 @@
+[
+  [
+    "documents",
+    "Quel est le titre de mon document cours.pdf ?",
+    [
+      "machine learning"
+    ]
+  ],
+  [
+    "documents",
+    "Qui a écrit mon rapport de stage ?",
+    [
+      "dupont"
+    ]
+  ],
+  [
+    "memoire",
+    "Tu te souviens de ce que je fais comme travail ?",
+    [
+      "boulanger|boulangerie"
+    ],
+    [
+      "je suis boulanger"
+    ]
+  ]
+]

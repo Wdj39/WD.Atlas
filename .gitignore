@@ -1,0 +1,25 @@
+# ATTENTION : dans un .gitignore, un commentaire doit être SEUL sur sa ligne
+# (« dossier/   # commentaire » ne marche pas : toute la ligne serait le nom du dossier).
+
+# --- Données PRIVÉES de l'utilisateur : ne JAMAIS les publier ---
+# conversations, mémoire, documents, profil, journal, fenêtre Edge
+donnees_assistant/
+# résultats du banc d'essai (tes réponses) + questions_perso.json
+banc_essai/
+# la liste des mots à ne jamais publier (voir verifier_avant_github.py)
+mots_prives.txt
+
+# --- Fichiers générés par Python ---
+__pycache__/
+*.pyc
+
+# --- Environnement Python ---
+venv/
+.venv/
+
+# --- Divers ---
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
