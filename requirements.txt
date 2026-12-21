@@ -1,6 +1,6 @@
 # Atlas — dépendances Python (testé avec Python 3.14 sous Windows)
 # Installation : python -m pip install -r requirements.txt
-gradio==6.30.0          # l'interface (page web locale)
+gradio==6.32.0          # l'interface (page web locale)
 ollama==0.6.3           # parler aux modèles installés avec Ollama
 numpy>=2.0              # calculs sur les vecteurs (recherche dans les documents, mémoire)
 pypdf>=6.0              # lire les PDF
